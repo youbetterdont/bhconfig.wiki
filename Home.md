@@ -167,3 +167,11 @@ ItemDisplay[blah]: %NAME%%MAP%%notify-dead%%CONTINUE%
 ItemDisplay[blah]: %NAME%%MAP%%notify-2%
 ```
 **Before:** The color of `blah` is 2. **After:** The color of `blah` is 2.
+
+### Item Detailed Notifications improvements
+
+* "Item detailed notifications" works as before when "Item Close Notifications" is enabled.
+* `%notify-dead%` is now supported with detailed notifications. This can be used to disable the notification while keeping a map box.
+* When "Item Close Notifications" is disabled, the detailed notifications are no longer generated when you leave an area and return to the item or when you drop an item. This uses `ITEMFLAG_NEW` described [here](https://d2mods.info/forum/viewtopic.php?p=486829#p486829). Also see the 4th hex digit in the test below, i.e., a0**2**010.
+
+![image](https://user-images.githubusercontent.com/39288882/78140735-52117b00-73df-11ea-8734-2663def2af8b.png)
