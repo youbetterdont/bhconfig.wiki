@@ -61,3 +61,109 @@ The "Ping Level" allows the user to control which lines in the config will ping 
 If no TIER level is specified, it defaults to TIER-0.
 
 ## New Behavior
+
+### Item Name Whitelisting
+
+This change impacts the priority of display rules that set item names vs. block them. Item display lines that set a name without the use of `%CONTINUE%` will take priority over blocking lines after this change. This makes it easier to white-list items without causing them to be drawn on the map or generate a notification. Here are some examples.
+
+Below, **Before** refers to behavior before this change (1.9.8). **After** is behavior after this change.
+
+```
+ItemDisplay[blah]: %NAME%
+ItemDisplay[blah]:
+```
+**Before:** Item is blocked.
+**After:** Item is displayed.
+
+---
+```
+ItemDisplay[blah]: %NAME%%CONTINUE%
+ItemDisplay[blah]:
+```
+**Before:** Item is blocked.
+**After:** Item is blocked.
+
+---
+```
+ItemDisplay[blah]: %NAME%%MAP%
+ItemDisplay[blah]:
+```
+**Before:** Item is displayed and pinged.
+**After:** Item is displayed and pinged.
+
+---
+```
+ItemDisplay[blah]: %NAME%%MAP%%CONTINUE%
+ItemDisplay[blah]:
+```
+**Before:** Item is displayed and pinged.
+**After:** Item is displayed and pinged.
+
+### Notify color behavior changes
+
+The behavior of notify colors has been changed. This only has an effect when "Item Detailed Notifications" is off. The main change is to make notify-color respect `%CONTINUE%`. We also never overwrite a defined notify-color with an undefined or dead color.
+
+**Before** below means behavior as of 1.9.8. **After** means after this change.
+
+Colors below refer to notification text. Example is a bit contrived, but the second `ItemDisplay` line could be a larger group that includes `blah`.
+```
+ItemDisplay[blah]: %NAME%%MAP%%notify-1%
+ItemDisplay[blah]: %NAME%%MAP%%notify-2%
+```
+**Before:** The color of `blah` is `2`. **After:** The color of `blah` is `1`.
+
+---
+```
+ItemDisplay[blah]: %NAME%%MAP%%notify-1%%CONTINUE%
+ItemDisplay[blah]: %NAME%%MAP%%notify-2%
+```
+**Before:** The color of `blah` is `2`. **After:** The color of `blah` is `2`.
+
+---
+```
+ItemDisplay[blah]: %NAME%%MAP%%notify-1%
+ItemDisplay[blah]: %NAME%%MAP%%notify-dead%
+```
+**Before:** No notification. **After:** The color of `blah` is `1`.
+
+---
+```
+ItemDisplay[blah]: %NAME%%MAP%%notify-1%%CONTINUE%
+ItemDisplay[blah]: %NAME%%MAP%%notify-dead%
+```
+**Before:** No notification. **After:** The color of `blah` is `1`.
+
+---
+```
+ItemDisplay[blah]: %NAME%%MAP%%notify-1%
+ItemDisplay[blah]: %NAME%%MAP%
+```
+**Before:** Default notification color (UNDEFINED_COLOR). **After:** The color of `blah` is `1`.
+
+---
+```
+ItemDisplay[blah]: %NAME%%MAP%%notify-1%%CONTINUE%
+ItemDisplay[blah]: %NAME%%MAP%
+```
+**Before:** Default notification color (UNDEFINED_COLOR). **After:** The color of `blah` is `1`.
+
+---
+```
+ItemDisplay[blah]: %NAME%%MAP%%notify-dead%
+ItemDisplay[blah]: %NAME%%MAP%
+```
+**Before:** Default notification color (UNDEFINED_COLOR). **After:** No notification.
+
+---
+```
+ItemDisplay[blah]: %NAME%%MAP%%notify-dead%%CONTINUE%
+ItemDisplay[blah]: %NAME%%MAP%
+```
+**Before:** Default notification color (UNDEFINED_COLOR). **After:** No notification.
+
+---
+```
+ItemDisplay[blah]: %NAME%%MAP%%notify-dead%%CONTINUE%
+ItemDisplay[blah]: %NAME%%MAP%%notify-2%
+```
+**Before:** The color of `blah` is 2. **After:** The color of `blah` is 2.
