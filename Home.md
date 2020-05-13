@@ -1,5 +1,7 @@
 # Diablo 2 item tiers
 
+Note: This is a bit out of sync with the latest `BH.cfg`. Needs updating.
+
 Created by u/youbetterdont on 5/11/19.
 
 This was inspired by this thread: https://www.reddit.com/r/diablo2/comments/bn5uxk/anyone_know_a_good_resource_for_determining_which/?utm_source=share&utm_medium=ios_app
