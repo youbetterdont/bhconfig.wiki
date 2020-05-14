@@ -27,6 +27,25 @@ For example, early in the ladder reset you can set the ping level to the highest
 
 Read more about tiers in the Item Tiers System section of this guide!
 
+**Filter Aggressiveness Setting:** BH now supports the ability to change the aggressiveness of the item filter in-game (see image below). The default config takes advantage of this by configuring each of these filter modes.
+
+![filter level](https://i.imgur.com/6USCAXw.png)
+
+The table below describes the item filter modes at a high level. Here are some details to help interpret it:
+
+* For gold, 3000+ means all gold piles of at least 3000 are shown.
+* For potions, Super+ means super healing/mana pots and both types of rejuvs are shown.
+* For gems, Flawless+ means only flawless and perfect gems are shown.
+* For white and magic items, "Hide useless" means to hide stuff that is truly pretty useless. A good example would be a 1 socket white item. There's just nothing you can really do with such an item. However, a 0 socket double axe is not considered useless. You might want such a thing for a CTA base, for example. Of course, a white double axe won't generate a ping, but we don't hide it as a "useless" item either.
+* "Whitelist only" means only items explicitly whitelisted by the config will be shown. The config tries to whitelist items that conceivably someone might want to pick up. However, there is some **risk** to using the Aggressive filter mode. It will inevitably hide something that someone wished it did not. It's advisable to look at the config yourself before using the Aggressive mode.
+
+|            | Gold     | Potions  | Arrows | Gems      | Runes    | Inferior       | White Items    | Magic Items    | Rare Items     | Sets/Uniques |
+|------------|----------|----------|--------|-----------|----------|----------------|----------------|----------------|----------------|--------------|
+| None       | Show all | Show all | Show   | Show all  | Show all | Show all       | Show all       | Show all       | Show all       | Show all     |
+| Minimal    | 3000+    | Super+   | Hide   | Show all  | Show all | Show all       | Show all       | Show all       | Show all       | Show all     |
+| Moderate   | 3000+    | Super+   | Hide   | Show all  | Show all | Whitelist only | Hide useless   | Hide useless   | Show all       | Show all     |
+| Aggressive | 3000+    | Super+   | Hide   | Flawless+ | Show all | Whitelist only | Whitelist only | Whitelist only | Whitelist only | Show all     |
+
 ## Item Tiers System
 The default configuration classifies items in various Tiers from 1 (very good/expensive loot) to Tier 6 (ladder reset loot). Find more information below regarding each of these tiers and examples of items that belong in them.
 
