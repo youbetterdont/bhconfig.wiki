@@ -11,11 +11,15 @@ E.g.: Shako - A notification pops up in the in-game chat area that shows the ite
 
 ![shako](https://i.imgur.com/m3KaAEP.png)
 
-**In-game maphack options:** Once in a game, you have access to the BH 1.9.9 options menu. This allows you to modify things such as showing monsters on the map, showing their enchantments and resistances, showing missiles, chests, using max light radius, removing weather, etc. 
+**In-game maphack options:** Once in a game, you have access to the BH options menu. This allows you to modify things such as showing monsters on the map, showing their enchantments and resistances, showing missiles, chests, using max light radius, removing weather, etc. 
 
 Once you modify these settings in-game, they will be saved as part of your configuration and will remain this way until you decide to change them again.
 
-**Item Tiers System:** The default maphack configuration will feature a tier system. This allows the player to decide on which items will be pinged (see item #1). 
+To open the in-game settings, Ctrl+Left Click on the "BH X.X.X" box visible in game. Right click on the box title bar to close (where cursor is shown below).
+
+![settings](https://i.imgur.com/nSHZaSM.png) ![close](https://i.imgur.com/9oDQS0h.png)
+
+**Item Tiers System:** The default maphack configuration will feature a tier system. Items are classified into tiers roughly based on how likely it is a player would like to pick up the particular item. The system combined with the new BH "ping level" feature allows the player to choose which item tiers generate notifications and map boxes (see feature #1) from the in-game menu.
 
 For example, early in the ladder reset we suggest you do not filter out any item tiers. This will allow you to receive notifications, for example, for a cheap Insight runeword base. Later in the ladder, you may want to start ignoring lower tier items, jewels and such - in this case the player would filter out items lower than Tier 3.
 
