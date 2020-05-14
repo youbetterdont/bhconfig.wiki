@@ -1,4 +1,5 @@
 # How to navigate through the configuration file (`BH.cfg`)
+by KevinVickers
 
 The SlashDiablo MH configuration file is `BH.cfg`. This file can be opened and edited in any text editor such as Notepad, Sublime, etc.
 
