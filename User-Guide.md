@@ -1,5 +1,7 @@
 # Slash Diablo Default Maphack Config User Guide
 
+Thanks to KevinVickers for his initial draft of this guide!
+
 ## Maphack features in a nutshell
 With the Slash Diablo Maphack and its default configuration you will be able to benefit the following features:
 
