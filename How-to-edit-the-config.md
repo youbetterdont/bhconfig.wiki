@@ -15,9 +15,9 @@ To access the Uniques and Sets category, search for 'Uniques and Sets':
 To access the Socktables section, search for 'Socktables'. To access the Shopping section, search for 'Shopping'.
 
 ## How to change an item to a different tier
-You may want to change an item to a different tier for various reasons. In the example below, I will move The Oculus and Stormshield from Tier 4 to Tier 3. This could be due to the fact that I no longer need any other Tier 4 items and would like to filter those out. 
+You may want to change an item to a different tier for various reasons. In the example below, I will move The Oculus from Tier 4 to Tier 3. This could be due to the fact that I no longer need any other Tier 4 items and would like to filter those out. 
 
-Since I still need an Oculus and Stormshield, I will move them to Tier 3 and turn off notifications for Tier 4.
+Since I still need an Oculus, I will move it to Tier 3 and turn off notifications for Tier 4.
 Before we start with the step-by-step instructions let's take a look at what makes an item belong in a specific Tier:
  
 ![example](https://i.imgur.com/pdcAahT.png)
