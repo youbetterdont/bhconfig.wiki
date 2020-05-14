@@ -1,6 +1,11 @@
 # Slash Diablo Default Maphack Config User Guide
 
+## Acknowledgements
 Thanks to KevinVickers for his initial draft of this guide!
+
+Also thanks to Labarr, Dax, SlashPanda, and the rest of the HC crew for the feedback and discussions along the way.
+
+Of course thanks to planqi, Danny and the rest of the BH devs for all their work making this possible.
 
 ## Maphack features in a nutshell
 With the Slash Diablo Maphack and its default configuration you will be able to benefit the following features:
