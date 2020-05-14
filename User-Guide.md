@@ -134,3 +134,15 @@ Consult the [latest config directly](https://github.com/youbetterdont/bhconfig/r
 **Question:** If I make modifications, is there a way to keep them while still getting the updates from the default?
 
 **Answer:** Unfortunately, any changes you make to `BH.cfg` will need to be maintained by the user. So if you update your config to the latest, you need to copy/paste your additions and changes back in. Fortunately, the in-game settings are now saved to a separate file, `BH_settings.cfg`, so your preferences such as ping level, filter level, quest bug warning, etc. will not be impacted by a config update. If you feel that your changes are fairly general and would be beneficial to the community, then we should think about incorporating them into the default.
+
+---
+
+**Question:** Can I remove the chat notifications but still use the boxes displayed on the map? / Can I remove the boxes on the map and keep the chat notifications?
+
+**Answer:** Unfortunately, both of these are not possible at the moment. Chat notifications and the boxes displayed on the map are tied together. If you use the Ping Tiers option from the in-game menu, this will remove both the chat notification and boxes displayed on the map.
+
+---
+
+**Question:** Will changing my Ping Tiers level affect what items are completely hidden from me?
+
+**Answer:** No. Changing the Ping Tiers level will only remove chat notifications and boxes displayed on the map. It will never affect which items are completely hidden from the player. 
