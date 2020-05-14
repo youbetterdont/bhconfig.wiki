@@ -7,9 +7,9 @@ With the Slash Diablo Maphack and its default configuration you will be able to 
 
 **Item Pings:** A notification via in-game chat will announce when an item was dropped. Furthermore, a box which color matches the notification tier will appear on the minimap.
 
-E.g.: Swirling Crystal (gold) - This would notify the player an Oculus has dropped. A gold box would appear on the minimap to mark the item’s location when the player is in proximity.
+E.g.: Shako - A notification pops up in the in-game chat area that shows the item name. A red box appears on the minimap to mark the item’s location when the player is in proximity.
 
-![shako](https://imgur.com/a/At2ZD0f)
+![shako](https://i.imgur.com/m3KaAEP.png)
 
 **In-game maphack options:** Once in a game, you have access to the BH 1.9.9 options menu. This allows you to modify things such as showing monsters on the map, showing their enchantments and resistances, showing missiles, chests, using max light radius, removing weather, etc. 
 
