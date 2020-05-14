@@ -123,6 +123,12 @@ Consult the [latest config directly](https://github.com/youbetterdont/bhconfig/r
 
 ---
 
+**Question:** Is X item that pinged worth anything?
+
+**Answer:** The tier system was developed in part to help new users evaluate the worth of items. In the beginning of the ladder, tier 4 (gold) and tier 5 (green) items are tradeable for mid-runes. In the later part of the ladder, only tier 3 and up items are worth bothering much with. So you can start ladder with ping level 5 or 6, then adjust it towards 3 as you see that no one wants common items anymore. Then you won't be bugged with notifications for junk no one wants anymore!
+
+---
+
 **Question:** Why is X item in Tier Y?
 
 **Answer:** We tried to organize the tiers so that items that the majority of people want to pick up are in the highest tiers: 1, 2, 3. Everyone will have different opinions on these choices, but if you feel that something is very off, please create an issue here or ask on discord.
