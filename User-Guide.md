@@ -1,7 +1,5 @@
 # Slash Diablo Default Maphack Config User Guide
 
-## Introduction
-
 ## Maphack features in a nutshell
 With the Slash Diablo Maphack and its default configuration you will be able to benefit the following features:
 
@@ -88,3 +86,7 @@ First, the map box color of these items will match the quality type. So an unide
 Second, the tier placement is designed to to align with the natural progression of the game. Items that are often picked up, such as charms and jewels ping with tier 4, for example, while less sought after items, such as rare gloves and boots ping with tier 5.
 
 Third, the tier designation of some of these items will change after identified. The default config does not attempt to judge the value of rare and magic items. It will attempt to classify identified unique items. For example, if a set amulet drops, it will ping in tier 4. If it identified as Tal Rasha's amulet, it will jump up to tier 3. If it's anything else, it will lose it's tier designation entirely.
+
+## More information
+
+Consult the [latest config directly](https://github.com/youbetterdont/bhconfig/releases/latest/download/BH.cfg) for details on the items tiers and filtering. See the main BH repo [wiki](https://github.com/planqi/slashdiablo-maphack/wiki) for general info on how to write your own filter.
