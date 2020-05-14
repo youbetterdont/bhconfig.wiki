@@ -5,9 +5,9 @@
 ## Maphack features in a nutshell
 With the Slash Diablo Maphack and its default configuration you will be able to benefit the following features:
 
-**Item Pings:** A notification via in-game chat will announce when an item was dropped. Furthermore, a box which color matches the notification tier will appear on the minimap.
+**Item Pings:** A notification via in-game chat will announce when an item was dropped. Furthermore, a box with color matching the notification tier will appear on the minimap.
 
-E.g.: Shako - A notification pops up in the in-game chat area that shows the item name. A red box appears on the minimap to mark the item’s location when the player is in proximity.
+E.g.: Shako - A notification pops up in the in-game chat area that shows the item name. A red box appears on the minimap to mark the item’s location when the player is in proximity. In this case, red is the color of tier 3 items, and you can see the red box color is matching the `T3` label on Shako.
 
 ![shako](https://i.imgur.com/m3KaAEP.png)
 
@@ -19,14 +19,14 @@ To open the in-game settings, Ctrl+Left Click on the "BH X.X.X" box visible in g
 
 ![settings](https://i.imgur.com/nSHZaSM.png) ![close](https://i.imgur.com/9oDQS0h.png)
 
-**Item Tiers System:** The default maphack configuration will feature a tier system. Items are classified into tiers roughly based on how likely it is a player would like to pick up the particular item. The system combined with the new BH "ping level" feature allows the player to choose which item tiers generate notifications and map boxes (see feature #1) from the in-game menu.
+**Item Tiers System:** The default maphack configuration features a tier system. Items are classified into tiers roughly based on how likely it is a player would like to pick up the particular item. The system combined with the new BH "ping level" feature allows the player to choose which item tiers generate notifications and map boxes (see feature #1) from the in-game menu.
 
 For example, early in the ladder reset we suggest you do not filter out any item tiers. This will allow you to receive notifications, for example, for a cheap Insight runeword base. Later in the ladder, you may want to start ignoring lower tier items, jewels and such - in this case the player would filter out items lower than Tier 3.
 
 Read more about tiers in the Item Tiers System section of this guide!
 
 ## Item Tiers System
-The default configuration will classify items in various Tiers from 1 (very good/expensive loot) to Tier 6 (ladder reset loot). Find more information below regarding each of these tiers and examples of items that belong in them.
+The default configuration classifies items in various Tiers from 1 (very good/expensive loot) to Tier 6 (ladder reset loot). Find more information below regarding each of these tiers and examples of items that belong in them.
 
 ### Tier 1 - Orange
 The items in this category are top tier, the cream of the crop and often the most sought after loot in the game.
