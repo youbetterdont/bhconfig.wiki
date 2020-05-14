@@ -63,34 +63,34 @@ The default configuration classifies items in various Tiers from 1 (very good/ex
 ### Tier 1 - Orange
 The items in this category are top tier, the cream of the crop and often the most sought after loot in the game. These items get an orange `T1` label attached to the name and an orange map-box. Some items in this category also get some special flair to make the notification more visible.
 
-Example of Tier 1 items: Griffon’s Eye, Death’s Web, Unidentified* Crown of Ages, Ethreal Tomb Reaver, Jah rune, Ber rune, Sur rune, etc.
+**Example of Tier 1 items:** Griffon’s Eye, Death’s Web, Unidentified* Crown of Ages, Ethreal Tomb Reaver, Jah rune, Ber rune, Sur rune, etc.
 
 ![dweb](https://i.imgur.com/Ed82neL.png) ![jah](https://i.imgur.com/gNuERRL.png)
 
 ### Tier 2 - Purple
 The items in this category are also of a very high quality. Although they aren’t Tier 1, these items have nothing to be ashamed of and can warrant a GG in chat whenever found. These items get a `T2` label and a purple map box.
 
-Example of Tier 2 items: Arachnid Mesh, The Stone of Jordan, Ethreal Reaper’s Toll, Zod rune, Cham rune, Lo rune, Ohm rune, Vex rune.
+**Example of Tier 2 items:** Arachnid Mesh, The Stone of Jordan, Ethreal Reaper’s Toll, Zod rune, Cham rune, Lo rune, Ohm rune, Vex rune.
 
 ### Tier 3 - Red
 Only the most serious experience chasers with a hint of bad boy attitude would ever filter-out Tier 3 items. Items in this category probably won’t make you rich but they surely are useful and sometimes even the best item possible in the character’s slot. Additionally, extremely rare items that may not see much use will also be in this category.
 
-Example of Tier 3 items: Harlequin Crest (Shako), Tal Rasha’s Guardianship (Armor), Ethereal Titan’s Revenge, Andariel’s Visage, Rainbow Facet Jewel, Gul rune, Ist rune, Mal rune, Mang Song’s Lesson (Archon Staff), 45 all resist Sacred Targe.
+**Example of Tier 3 items:** Harlequin Crest (Shako), Tal Rasha’s Guardianship (Armor), Ethereal Titan’s Revenge, Andariel’s Visage, Rainbow Facet Jewel, Gul rune, Ist rune, Mal rune, Mang Song’s Lesson (Archon Staff), 45 all resist Sacred Targe.
 
 ### Tier 4 - Gold
 Items found in this tier are usually common but nonetheless often very useful. On the other hand, items that are rare but have not much of a use will also appear in this category.
 
-Example of Tier 4 items: Magefist, The Oculus, Vipermagi, Ondal’s Wisdom, Ravenfrost, Reaper’s Toll, Immortal King Soul Cage (Armor), Griswold’s Redemption, Um rune, Pul rune, Lem rune.
+**Example of Tier 4 items:** Magefist, The Oculus, Vipermagi, Ondal’s Wisdom, Ravenfrost, Reaper’s Toll, Immortal King Soul Cage (Armor), Griswold’s Redemption, Um rune, Pul rune, Lem rune.
 
 ### Tier 5 - Green
 Items in this tier are usually very common and may sometimes provide temporary use. There are some items that are still best-in-slot in this category, but they are extremely common and/or very low demand.
 
-Example of Tier 5 items: Laying of Hands, Ribcracker, Vampire Gaze, Bloodfist, Hotspur, Stealskull, IK Belt/Helm, Chance Guards.
+**Example of Tier 5 items:** Laying of Hands, Ribcracker, Vampire Gaze, Bloodfist, Hotspur, Stealskull, IK Belt/Helm, Chance Guards.
 
 ### Tier 6 - Gray
 This category of items is closely related to the ladder reset and the first few days leading to a week. They will help you during these fresh starts by pinging items that could be useful on your way to conquest Baal in hell.
 
-Example of Tier 6 items: Basic insight bases, spirit sword bases, shoppable leaf fireball staves, shoppable White runeword bases with CE, various items that can be bought at NPC’s such as belts with life, faster run/walk boots, faster hit recovery or life armors.
+**Example of Tier 6 items:** Basic insight bases, spirit sword bases, shoppable leaf fireball staves, shoppable White runeword bases with CE, various items that can be bought at NPC’s such as belts with life, faster run/walk boots, faster hit recovery or life armors.
 
 ### Items with special treatment
 Magic and rare items obviously cannot be judged until identified. This also applies to uniques that can roll as several different items, such as rings and amulets. These items are still incorporated into the tier system, but they receive some special treatment.
