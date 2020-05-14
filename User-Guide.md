@@ -139,7 +139,7 @@ Consult the [latest config directly](https://github.com/youbetterdont/bhconfig/r
 
 **Question:** Can I remove the chat notifications but still use the boxes displayed on the map? / Can I remove the boxes on the map and keep the chat notifications?
 
-**Answer:** Unfortunately, both of these are not possible at the moment. Chat notifications and the boxes displayed on the map are tied together. If you use the Ping Tiers option from the in-game menu, this will remove both the chat notification and boxes displayed on the map.
+**Answer:** This is possible, but this config does not support this feature. We found it was kind of unnatural to get a box without a notification. Chat notifications and the boxes displayed on the map are always tied together. If you use the Ping Tiers option from the in-game menu, this will remove both the chat notification and boxes displayed on the map. If you really would like this feature, look into the %notify-dead% keyword in the BH documentation.
 
 ---
 
