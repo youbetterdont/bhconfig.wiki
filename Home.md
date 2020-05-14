@@ -1,1 +1,1 @@
-adf
+This is the wiki for the Slash Diablo Maphack Config from M81. See the [user guide](https://github.com/youbetterdont/bhconfig/wiki/User-Guide)!
