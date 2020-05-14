@@ -104,3 +104,33 @@ Third, the tier designation of some of these items will change after identified.
 ## More information
 
 Consult the [latest config directly](https://github.com/youbetterdont/bhconfig/releases/latest/download/BH.cfg) for details on the items tiers and filtering. See the main BH repo [wiki](https://github.com/planqi/slashdiablo-maphack/wiki) for general info on how to write your own filter.
+
+## Questions and Answers
+
+**Question:** What's with all the green boxes?
+
+**Answer:** Green was chosen as the color to represent Tier 5 items. There are a very limited number of colors available for both text and mapbox display, and even fewer of those colors have good visibility. Unfortunately, we have to share this color with set item text, so it takes a little getting used to. We may have more colors available to us in the future.
+
+---
+
+**Question:** Why am I getting so many pings?
+
+**Answer:** Your ping level is probably set too high for your liking. Use the in-game menu to change it to a smaller value. If you only like pings for very good items, a setting of 3 is appropriate.
+
+---
+
+**Question:** Why is X item in Tier Y?
+
+**Answer:** We tried to organize the tiers so that items that the majority of people want to pick up are in the highest tiers: 1, 2, 3. Everyone will have different opinions on these choices, but if you feel that something is very off, please create an issue here or ask on discord.
+
+---
+
+**Question:** Can I get something added to the default?
+
+**Answer:** Probably. There's obviously a possibility we missed something. You can ask in discord or add it yourself if you're good with github.
+
+---
+
+**Question:** If I make modifications, is there a way to keep them while still getting the updates from the default?
+
+**Answer:** Unfortunately, any changes you make to `BH.cfg` will need to be maintained by the user. So if you update your config to the latest, you need to copy/paste your additions and changes back in. Fortunately, the in-game settings are now saved to a separate file, `BH_settings.cfg`, so your preferences such as ping level, filter level, quest bug warning, etc. will not be impacted by a config update. If you feel that your changes are fairly general and would be beneficial to the community, then we should think about incorporating them into the default.
