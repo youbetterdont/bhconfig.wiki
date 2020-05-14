@@ -21,7 +21,9 @@ To open the in-game settings, Ctrl+Left Click on the "BH X.X.X" box visible in g
 
 **Item Tiers System:** The default maphack configuration features a tier system. Items are classified into tiers roughly based on how likely it is a player would like to pick up the particular item. The system combined with the new BH "ping level" feature allows the player to choose which item tiers generate notifications and map boxes (see feature #1) from the in-game menu.
 
-For example, early in the ladder reset we suggest you do not filter out any item tiers. This will allow you to receive notifications, for example, for a cheap Insight runeword base. Later in the ladder, you may want to start ignoring lower tier items, jewels and such - in this case the player would filter out items lower than Tier 3.
+For example, early in the ladder reset you can set the ping level to the highest value, enabling pings on all tiers. This will allow you to receive notifications for items like a cheap Insight base or a spirit sword base. Later in the ladder, you may want to start ignoring lower tier items (jewels and such) in this case the player could set the ping level to 3, meaning ping tier 3 (red box) items and better.
+
+![Ping level](https://i.imgur.com/qBR6OYT.png)
 
 Read more about tiers in the Item Tiers System section of this guide!
 
