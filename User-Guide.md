@@ -10,13 +10,15 @@ Of course thanks to planqi, Danny and the rest of the BH devs for all their work
 ## Maphack features in a nutshell
 With the Slash Diablo Maphack and its default configuration you will be able to benefit the following features:
 
-**Item Pings:** A notification via in-game chat will announce when an item was dropped. Furthermore, a box with color matching the notification tier will appear on the minimap.
+### Item Pings
+A notification via in-game chat will announce when an item was dropped. Furthermore, a box with color matching the notification tier will appear on the minimap.
 
 E.g.: Shako - A notification pops up in the in-game chat area that shows the item name. A red box appears on the minimap to mark the item’s location when the player is in proximity. In this case, red is the color of tier 3 items, and you can see the red box color is matching the `T3` label on Shako.
 
 ![shako](https://i.imgur.com/m3KaAEP.png)
 
-**In-game maphack options:** Once in a game, you have access to the BH options menu. This allows you to modify things such as showing monsters on the map, showing their enchantments and resistances, showing missiles, chests, using max light radius, removing weather, etc. 
+### In-game maphack options 
+Once in a game, you have access to the BH options menu. This allows you to modify things such as showing monsters on the map, showing their enchantments and resistances, showing missiles, chests, using max light radius, removing weather, etc. 
 
 Once you modify these settings in-game, they will be saved as part of your configuration and will remain this way until you decide to change them again.
 
@@ -24,7 +26,8 @@ To open the in-game settings, Ctrl+Left Click on the "BH X.X.X" box visible in g
 
 ![settings](https://i.imgur.com/nSHZaSM.png) ![close](https://i.imgur.com/9oDQS0h.png)
 
-**Item Tiers System:** The default maphack configuration features a tier system. Items are classified into tiers roughly based on how likely it is a player would like to pick up the particular item. The system combined with the new BH "ping level" feature allows the player to choose which item tiers generate notifications and map boxes (see feature #1) from the in-game menu.
+### Item Tiers System
+The default maphack configuration features a tier system. Items are classified into tiers roughly based on how likely it is a player would like to pick up the particular item. The system combined with the new BH "ping level" feature allows the player to choose which item tiers generate notifications and map boxes (see feature #1) from the in-game menu.
 
 For example, early in the ladder reset you can set the ping level to the highest value, enabling pings on all tiers. This will allow you to receive notifications for items like a cheap Insight base or a spirit sword base. Later in the ladder, you may want to start ignoring lower tier items (jewels and such) in this case the player could set the ping level to 3, meaning ping tier 3 (red box) items and better.
 
@@ -34,7 +37,8 @@ Note that the in-game setting uses the `<=` symbol. So interpret this as "ping a
 
 Read more about tiers in the Item Tiers System section of this guide!
 
-**Filter Aggressiveness Setting:** BH now supports the ability to change the aggressiveness of the item filter in-game (see image below). The default config takes advantage of this by configuring each of these filter modes.
+### Filter Aggressiveness Setting
+BH now supports the ability to change the aggressiveness of the item filter in-game (see image below). The default config takes advantage of this by configuring each of these filter modes.
 
 ![filter level](https://i.imgur.com/6USCAXw.png)
 
