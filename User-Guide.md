@@ -1,0 +1,59 @@
+# Slash Diablo Default Maphack Config User Guide
+
+## Introduction
+
+## Maphack features in a nutshell
+With the Slash Diablo Maphack and its default configuration you will be able to benefit the following features:
+
+**Item Pings:** A notification via in-game chat will announce when an item was dropped. Furthermore, a box which color matches the notification tier will appear on the minimap.
+
+E.g.: Swirling Crystal (gold) - This would notify the player an Oculus has dropped. A gold box would appear on the minimap to mark the item’s location when the player is in proximity.
+
+![shako](https://imgur.com/a/At2ZD0f)
+
+**In-game maphack options:** Once in a game, you have access to the BH 1.9.9 options menu. This allows you to modify things such as showing monsters on the map, showing their enchantments and resistances, showing missiles, chests, using max light radius, removing weather, etc. 
+
+Once you modify these settings in-game, they will be saved as part of your configuration and will remain this way until you decide to change them again.
+
+**Item Tiers System:** The default maphack configuration will feature a tier system. This allows the player to decide on which items will be pinged (see item #1). 
+
+For example, early in the ladder reset we suggest you do not filter out any item tiers. This will allow you to receive notifications, for example, for a cheap Insight runeword base. Later in the ladder, you may want to start ignoring lower tier items, jewels and such - in this case the player would filter out items lower than Tier 3.
+
+Read more about tiers in the Item Tiers System section of this guide!
+
+## Item Tiers System
+The default configuration will classify items in various Tiers from 1 (very good/expensive loot) to Tier 6 (ladder reset loot). Find more information below regarding each of these tiers and examples of items that belong in them.
+
+### Tier 1 - Orange
+The items in this category are top tier, the cream of the crop and often the most sought after loot in the game.
+
+Example of Tier 1 items: Griffon’s Eye, Death’s Web, Unidentified* Crown of Ages, Ethreal Tomb Reaver, Jah rune, Ber rune, Sur rune, etc.
+
+### Tier 2 - Purple
+The items in this category are also of a very high quality. Although they aren’t Tier 1, these items have nothing to be ashamed of and can warrant a GG in chat whenever found.
+Example of Tier 2 items: Arachnid Mesh, The Stone of Jordan, Ethreal Reaper’s Toll, Zod rune, Cham rune, Lo rune, Ohm rune, Vex rune.
+
+### Tier 3 - Red
+Only the most serious experience chasers with a hint of bad boy attitude would ever filter-out Tier 3 items. Items in this category probably won’t make you rich but they surely are useful and sometimes even the best item possible in the character’s slot. Additionally, extremely rare items that may not see much use will also be in this category.
+Example of Tier 3 items: Harlequin Crest (Shako), Tal Rasha’s Guardianship (Armor), Ethreal Titan’s Revenge, Andariel’s Visage, Rainbow Facet Jewel, Gul rune, Ist rune, Mal rune, Mang Song’s Lesson (Archon Staff), 45 all resist Sacred Targe.
+
+### Tier 4 - Gold
+Items found in this tier are usually common but nonetheless often very useful. On the other hand, items that are rare but have not much of a use will also appear in this category.
+Example of Tier 4 items: Magefist, The Oculus, Vipermagi, Ondal’s Wisdom, Ravenfrost, Reaper’s Toll, Immortal King Soul Cage (Armor), Unidentified* Griswold’s Redemption, Um rune, Pul rune, Lem rune.
+
+### Tier 5 - Green
+Items in this tier are usually very common and may sometimes provide temporary use and on much rarer occasions longer term use.
+Example of Tier 5 items: Laying of Hands, Ribcracker, Vampire Gaze, Bloodfist, Hotspur, Stealskull, IK Belt/Helm, Chance Guards.
+
+### Tier 6 - Gray
+This category of items is closely related to the ladder reset and the first few days leading to a week. They will help you during these fresh starts by pinging items that could be useful on your way to conquest Baal in hell.
+Example of Tier 6 items: Leaf runeword bases with good staff mods such as +3 fireball, White runeword bases with good staff mods such as +3 Corpse Explosion, various items that can be bought at NPC’s such as belts with life, faster run/walk boots, faster hit recovery or life armors.
+
+### Items with special treatment
+Magic and rare items obviously cannot be judged until identified. This also applies to uniques that can roll as several different items, such as rings and amulets. These items are still incorporated into the tier system, but they receive some special treatment.
+
+First, the map box color of these items will match the quality type. So an unidentified magic item map box is blue and a rare item is yellow.
+
+Second, the tier placement is designed to to align with the natural progression of the game. Items that are often picked up, such as charms and jewels ping with tier 4, for example, while less sought after items, such as rare gloves and boots ping with tier 5.
+
+Third, the tier designation of some of these items will change after identified. The default config does not attempt to judge the value of rare and magic items. It will attempt to classify identified unique items. For example, if a set amulet drops, it will ping in tier 4. If it identified as Tal Rasha's amulet, it will jump up to tier 3. If it's anything else, it will lose it's tier designation entirely.
