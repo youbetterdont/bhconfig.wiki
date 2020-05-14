@@ -25,7 +25,7 @@ For example, early in the ladder reset you can set the ping level to the highest
 
 ![Ping level](https://i.imgur.com/qBR6OYT.png)
 
-Note that the in-game setting uses the `<=` symbol. So interpret this as "ping all tiers matching this number and smaller". Note that the smaller the number, the better the tier. So setting it to 4 will ping tiers 1, 2, 3, and 4, but **not** tiers 5 and 6. Also note that this setting will **never** hide items. It only controls the notification and map box generation.
+Note that the in-game setting uses the `<=` symbol. So interpret this as "ping all tiers matching this number and smaller". The smaller the number, the better the tier. So setting it to 4 will ping tiers 1, 2, 3, and 4, but **not** tiers 5 and 6. Also note that this setting will **never** hide items. It only controls the notification and map box generation.
 
 Read more about tiers in the Item Tiers System section of this guide!
 
