@@ -125,7 +125,13 @@ Consult the [latest config directly](https://github.com/youbetterdont/bhconfig/r
 
 **Question:** Is X item that pinged worth anything?
 
-**Answer:** The tier system was developed in part to help new users evaluate the worth of items. In the beginning of the ladder, tier 4 (gold) and tier 5 (green) items are tradeable for mid-runes. In the later part of the ladder, only tier 3 and up items are worth bothering much with. So you can start ladder with ping level 5 or 6, then adjust it towards 3 as you see that no one wants common items anymore. Then you won't be bugged with notifications for junk no one wants anymore!
+**Answer:** The tier system was developed in part to help new users evaluate the worth of items. In the beginning of the ladder, tier 4 (gold) and tier 5 (green) items are tradeable for mid-runes. In the later part of the ladder, only tier 3 and up items are easily tradeable for the most part.
+
+---
+
+**Question:** What should I set my ping level to?
+
+**Answer:** In the early ladder, it should be set to either 5 or 6 most likely. Later in ladder, 3, 4, and 5 are all good settings. If you only want notifications on stuff that's highly tradeable, stick to ping level 3. If you still like being notified about potentially interesting drops, then go with ping level 4 or 5. Regardless of the setting, the item will still display the tier level in the item name.
 
 ---
 
