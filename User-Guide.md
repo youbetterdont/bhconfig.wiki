@@ -44,12 +44,18 @@ BH now supports the ability to change the aggressiveness of the item filter in-g
 
 The table below describes the item filter modes at a high level.
 
-|            | Gold     | Potions  | Arrows | Gems      | Runes    | Inferior       | White Items    | Magic Items    | Rare Items     | Sets/Uniques |
-|------------|----------|----------|--------|-----------|----------|----------------|----------------|----------------|----------------|--------------|
-| None       | Show all | Show all | Show   | Show all  | Show all | Show all       | Show all       | Show all       | Show all       | Show all     |
-| Minimal    | 3000+    | Super+   | Hide   | Show all  | Show all | Show all       | Show all       | Show all       | Show all       | Show all     |
-| Moderate   | 3000+    | Super+   | Hide   | Show all  | Show all | Whitelist only* | Hide useless   | Hide useless   | Show all       | Show all     |
-| Aggressive | 3000+    | Super+   | Hide   | Flawless+ | Show all | Whitelist only* | Whitelist only* | Whitelist only* | Whitelist only* | Show all     |
+|              | None     | Minimal  | Moderate       | Aggressive     |
+|--------------|----------|----------|----------------|----------------|
+| Gold         | Show all | 3000+    | 3000+          | 3000+          |
+| Potions      | Show all | Super+   | Super+         | Super+         |
+| Arrows       | Show     | Hide     | Hide           | Hide           |
+| Gems         | Show all | Show all | Show all       | Flawless+      |
+| Runes        | Show all | Show all | Show all       | Show all       |
+| Inferior     | Show all | Show all | Whitelist only | Whitelist only |
+| White Items  | Show all | Show all | Hide useless   | Whitelist only |
+| Magic Items  | Show all | Show all | Hide useless   | Whitelist only |
+| Rare Items   | Show all | Show all | Show all       | Whitelist only |
+| Sets/Uniques | Show all | Show all | Show all       | Show all       |
 
 \* See below
 
@@ -104,6 +110,18 @@ First, the map box color of these items will match the quality type. So an unide
 Second, the tier placement is designed to to align with the natural progression of the game. Items that are often picked up, such as charms and jewels ping with tier 4, for example, while less sought after items, such as rare gloves and boots ping with tier 5.
 
 Third, the tier designation of some of these items will change after identified. The default config does not attempt to judge the value of rare and magic items. It will attempt to classify identified unique items. For example, if a set amulet drops, it will ping in tier 4. If it identified as Tal Rasha's amulet, it will jump up to tier 3. If it's anything else, it will lose it's tier designation entirely.
+
+The table below indicates the required ping level for several of the "special treatment" type items.
+
+| Ping level           | 6 | 5 | 4 | 3 | 2 | 1 |
+|----------------------|---|---|---|---|---|---|
+| Rare boots/gloves    | X | X |   |   |   |   |
+| Small & Grand Charms | X | X | X |   |   |   |
+| Magic & Rare Jewels  | X | X | X |   |   |   |
+| Rainbow Facets       | X | X | X | X |   |   |
+| Unique Jewelry       | X | X | X | X |   |   |
+
+\* TODO: This is not yet implemented.
 
 ## More information
 
