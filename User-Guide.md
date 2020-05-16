@@ -113,15 +113,15 @@ Third, the tier designation of some of these items will change after identified.
 
 The table below indicates the required ping level for several of the "special treatment" type items.
 
-| Ping level           | 6 | 5 | 4 | 3 | 2 | 1 |
-|----------------------|---|---|---|---|---|---|
-| Rare boots/gloves    | X | X |   |   |   |   |
-| Small & Grand Charms | X | X | X |   |   |   |
-| Magic & Rare Jewels  | X | X | X |   |   |   |
-| Rainbow Facets       | X | X | X | X |   |   |
-| Unique Jewelry       | X | X | X | X |   |   |
-
-\* TODO: This is not yet implemented.
+| Ping level            | 6 | 5 | 4 | 3 | 2 | 1 |
+|-----------------------|---|---|---|---|---|---|
+| Rare boots/gloves     | X | X |   |   |   |   |
+| Small & Grand Charms  | X | X | X |   |   |   |
+| Magic & Rare Jewels   | X | X | X |   |   |   |
+| Magic & Rare Circlets | X | X | X |   |   |   |
+| Rainbow Facets        | X | X | X | X |   |   |
+| Unique Jewelry        | X | X | X | X |   |   |
+| Ormus Robes           | X | X | X | X |   |   |
 
 ## More information
 
