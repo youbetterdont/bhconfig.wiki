@@ -145,7 +145,9 @@ Consult the [latest config directly](https://github.com/youbetterdont/bhconfig/r
 
 **Question:** What's with all the green boxes?
 
-**Answer:** Green was chosen as the color to represent Tier 5 items. There are a very limited number of colors available for both text and mapbox display, and even fewer of those colors have good visibility. Unfortunately, we have to share this color with set item text, so it takes a little getting used to. We may have more colors available to us in the future.
+**Answer:** If not using glide, tier 5 items are colored “set item green”. Without glide, there are a very limited number of colors available for both text and mapbox display, and even fewer of those colors have good visibility. Unfortunately in this case, we have to share this color with set item text, so it takes a little getting used to.
+
+If using glide, the green is more of a sage color to make it distinct from “set item green”.
 
 ---
 
