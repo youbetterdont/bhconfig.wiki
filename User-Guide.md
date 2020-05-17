@@ -83,7 +83,7 @@ The items in this category are also of a very high quality. Although they aren�
 **Example of Tier 2 items:** Arachnid Mesh, The Stone of Jordan, Ethreal Reaper’s Toll, Zod rune, Cham rune, Lo rune, Ohm rune, Vex rune.
 
 ### Tier 3 - Red
-Only the most serious experience chasers with a hint of bad boy attitude would ever filter-out Tier 3 items. Items in this category probably won’t make you rich but they surely are useful and sometimes even the best item possible in the character’s slot. Additionally, extremely rare items that may not see much use will also be in this category.
+Only the most serious experience chasers with a hint of bad boy attitude would ever disable Tier 3 pings. Items in this category probably won’t make you rich but they surely are useful and sometimes even the best item possible in the character’s slot. Additionally, extremely rare items that may not see much use will also be in this category.
 
 **Example of Tier 3 items:** Harlequin Crest (Shako), Tal Rasha’s Guardianship (Armor), Ethereal Titan’s Revenge, Andariel’s Visage, Rainbow Facet Jewel, Gul rune, Ist rune, Mal rune, Mang Song’s Lesson (Archon Staff), 45 all resist Sacred Targe.
 
