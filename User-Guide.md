@@ -103,6 +103,9 @@ This category of items is closely related to the ladder reset and the first few 
 **Example of Tier 6 items:** Basic insight bases, spirit sword bases, shoppable leaf fireball staves, shoppable White runeword bases with CE, various items that can be bought at NPC’s such as belts with life, faster run/walk boots, faster hit recovery or life armors.
 
 ### Items with special treatment
+
+#### Items with large value variation
+
 Magic and rare items obviously cannot be judged until identified. This also applies to uniques that can roll as several different items, such as rings and amulets. These items are still incorporated into the tier system, but they receive some special treatment.
 
 First, the map box color of these items will match the quality type. So an unidentified magic item map box is blue and a rare item is yellow.
@@ -122,6 +125,17 @@ The table below indicates the required ping level for several of the "special tr
 | Rainbow Facets        | X | X | X | X |   |   |
 | Unique Jewelry        | X | X | X | X |   |   |
 | Ormus Robes           | X | X | X | X |   |   |
+
+#### Gems and Crating Runes
+
+Gems and crafting runes also get some special treatment. Flawless gems get a small map box matching the gem in color. These map boxes are about 1/4 the size of the normal ones. See below.
+
+![gems](https://i.imgur.com/c1s8JA9.png)
+
+Ral and Hel runes get a small, green map box.
+
+Neither gems nor crafting runes generate notifications. The small map boxes are unconditional and cannot be disabled with the “Ping Tiers” setting.
+
 
 ## More information
 
@@ -173,7 +187,7 @@ Consult the [latest config directly](https://github.com/youbetterdont/bhconfig/r
 
 **Question:** Can I remove the chat notifications but still use the boxes displayed on the map? / Can I remove the boxes on the map and keep the chat notifications?
 
-**Answer:** The former is possible but the latter is not. However, this config does not support this feature. We found it was kind of unnatural to get a box without a notification. Chat notifications and the boxes displayed on the map are always tied together. If you use the Ping Tiers option from the in-game menu, this will remove both the chat notification and boxes displayed on the map. If you really would like this feature, look into the `%notify-dead%` keyword in the BH documentation.
+**Answer:** The former is possible but the latter is not. However, this config does not use this feature, with the exception of gems and crafting runes. Otherwise, chat notifications and the boxes displayed on the map are always tied together. If you use the Ping Tiers option from the in-game menu, this will remove both the chat notification and boxes displayed on the map. If you would like to use this feature more, look into the `%notify-dead%` keyword in the BH documentation.
 
 ---
 
