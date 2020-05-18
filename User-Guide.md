@@ -44,18 +44,18 @@ BH now supports the ability to change the aggressiveness of the item filter in-g
 
 The table below describes the item filter modes at a high level.
 
-|              | None     | Minimal  | Moderate       | Aggressive     |
-|--------------|----------|----------|----------------|----------------|
-| Gold         | Show all | 3000+    | 3000+          | 3000+          |
-| Potions      | Show all | Super+   | Super+         | Super+         |
-| Arrows       | Show     | Hide     | Hide           | Hide           |
-| Gems         | Show all | Show all | Show all       | Flawless+      |
-| Runes        | Show all | Show all | Show all       | Show all       |
-| Inferior     | Show all | Show all | Whitelist only | Whitelist only |
-| White Items  | Show all | Show all | Hide useless   | Whitelist only |
-| Magic Items  | Show all | Show all | Hide useless   | Whitelist only |
-| Rare Items   | Show all | Show all | Show all       | Whitelist only |
-| Sets/Uniques | Show all | Show all | Show all       | Show all       |
+|              | None     | Minimal  | Moderate        | Aggressive      |
+|--------------|----------|----------|-----------------|-----------------|
+| Gold         | Show all | 3000+    | 3000+           | 3000+           |
+| Potions      | Show all | Super+   | Super+          | Super+          |
+| Arrows       | Show     | Hide     | Hide            | Hide            |
+| Gems         | Show all | Show all | Show all        | Flawless+       |
+| Runes        | Show all | Show all | Show all        | Show all        |
+| Inferior     | Show all | Show all | Whitelist only* | Whitelist only* |
+| White Items  | Show all | Show all | Hide useless    | Whitelist only* |
+| Magic Items  | Show all | Show all | Hide useless    | Whitelist only* |
+| Rare Items   | Show all | Show all | Show all        | Whitelist only* |
+| Sets/Uniques | Show all | Show all | Show all        | Show all        |
 
 \* See below
 
@@ -130,11 +130,20 @@ The table below indicates the required ping level for several of the "special tr
 
 Gems and crafting runes also get some special treatment. Flawless gems get a small map box matching the gem in color. These map boxes are about 1/4 the size of the normal ones. See below.
 
-![gems](https://i.imgur.com/c1s8JA9.png)
+![gems](https://i.imgur.com/8EdI1Qa.png)
 
-Ral and Hel runes get a small, green map box.
+Ral runes get a small, green map box, and Hel runes get a small, gold map box.
 
-Neither gems nor crafting runes generate notifications. The small map boxes are unconditional and cannot be disabled with the “Ping Tiers” setting.
+The small map boxes do not generate notifications, are unconditional, and cannot be disabled with the “Ping Tiers” setting.
+
+Additionally, some crafting materials get a large map box with a notification in certain Ping Level settings. See the table below.
+
+| Ping level        | 6 | 5 | 4 | 3 | 2 | 1 |
+|-------------------|---|---|---|---|---|---|
+| Flawless Amethyst | X | X |   |   |   |   |
+| Ral               | X | X |   |   |   |   |
+| Sol               | X | X |   |   |   |   |
+| Hel               | X | X |   |   |   |   |
 
 
 ## More information
