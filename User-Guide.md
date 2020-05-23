@@ -44,20 +44,22 @@ BH now supports the ability to change the aggressiveness of the item filter in-g
 
 The table below describes the item filter modes at a high level.
 
-|              | None     | Minimal  | Moderate        | Aggressive      |
-|--------------|----------|----------|-----------------|-----------------|
-| Gold         | Show all | 3000+    | 3000+           | 3000+           |
-| Potions      | Show all | Super+   | Super+          | Super+          |
-| Arrows       | Show     | Hide     | Hide            | Hide            |
-| Gems         | Show all | Show all | Show all        | Flawless+       |
-| Runes        | Show all | Show all | Show all        | Show all        |
-| Inferior     | Show all | Show all | Whitelist only* | Whitelist only* |
-| White Items  | Show all | Show all | Hide useless    | Whitelist only* |
-| Magic Items  | Show all | Show all | Hide useless    | Whitelist only* |
-| Rare Items   | Show all | Show all | Show all        | Whitelist only* |
-| Sets/Uniques | Show all | Show all | Show all        | Show all        |
+|              | None     | Minimal/Moderate**      | Aggressive      |
+|--------------|----------|-------------------------|-----------------|
+| Gold         | Show all |         3000+           | 3000+           |
+| Potions      | Show all |         Super+          | Super+          |
+| Arrows       | Show     |         Hide            | Hide            |
+| Gems         | Show all |         Show all        | Flawless+       |
+| Runes        | Show all |         Show all        | Show all        |
+| Inferior     | Show all |         Whitelist only* | Whitelist only* |
+| White Items  | Show all |         Hide useless    | Whitelist only* |
+| Magic Items  | Show all |         Hide useless    | Whitelist only* |
+| Rare Items   | Show all |         Show all        | Whitelist only* |
+| Sets/Uniques | Show all |         Show all        | Show all        |
 
-\* See below
+\* See below.
+
+\*\* The minimal and moderate options are identical in terms of item filtering, but Minimal mode and lower enable notifications on crafting materials.
 
 Notes on the above table:
 * For gold, 3000+ means all gold piles of at least 3000 are shown.
@@ -136,15 +138,15 @@ Ral runes get a small, green map box, and Hel runes get a small, gold map box.
 
 The small map boxes do not generate notifications, are unconditional, and cannot be disabled with the “Ping Tiers” setting.
 
-Additionally, some crafting materials get a large map box with a notification in certain Ping Level settings. See the table below.
+Additionally, some crafting materials will generate drop notifications in certain **Filter** Level settings. See the table below.
 
-| Ping level        | 6 | 5 | 4 | 3 | 2 | 1 |
-|-------------------|---|---|---|---|---|---|
-| Flawless Amethyst | X | X |   |   |   |   |
-| Ral               | X | X |   |   |   |   |
-| Sol               | X | X |   |   |   |   |
-| Hel               | X | X |   |   |   |   |
+| Filter level        | None | Minimal | Moderate | Aggressive |
+|---------------------|------|---------|----------|------------|
+| Flawless Amethyst   | X    | X       |          |            |
+| Ral                 | X    | X       |          |            |
+| Hel                 | X    | X       |          |            |
 
+The Minimal and Moderate settings are identical in terms of what items they filter. The crafting material notification are the only difference between these settings. This was done so that that crafting material notifications can be controlled independently from the "Ping Level".
 
 ## More information
 
