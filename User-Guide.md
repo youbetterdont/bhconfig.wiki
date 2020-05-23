@@ -59,7 +59,7 @@ The table below describes the item filter modes at a high level.
 
 \* See below.
 
-\*\* The minimal and moderate options are identical in terms of item filtering, but Minimal mode and lower enable notifications on crafting materials.
+\*\* The minimal and moderate options are identical in terms of item filtering, but Minimal mode and lower enable notifications on crafting materials. See the Item Tiers System section for details.
 
 Notes on the above table:
 * For gold, 3000+ means all gold piles of at least 3000 are shown.
