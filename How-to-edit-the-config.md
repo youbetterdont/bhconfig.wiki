@@ -29,7 +29,7 @@ On the screenshot above, two items are highlighted:
 
 The Mang Song's Lesson is  identified as a Tier 3 item by the following attributes:
 * `%RED%`: Gives it a red color
-* `T4`: T4 adds the mention T4 to the item name
+* `T3`: T3 adds the mention T3 to the item name
 * `%TIER-3%`: The Tier group in which it belongs, this is used to define Tiers for use with the in-game "ping level" setting.
 
 Therefore, if we would like to move The Oculus from Tier 4 to Tier 3, we would need to make the following changes:
